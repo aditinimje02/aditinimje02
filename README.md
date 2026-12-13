@@ -1,7 +1,5 @@
 
-# Hi there, I'm Aditi Nimje 👋
-
-### E&TC Undergraduate | Embedded Systems & IoT 
+# Hi there, I'm Aditi Nimje 👋 
 
 I'm an Electronics and Telecommunication Engineering undergraduate interested in Embedded Systems, IoT, Hardware Development, and Wearable Electronics.
 
